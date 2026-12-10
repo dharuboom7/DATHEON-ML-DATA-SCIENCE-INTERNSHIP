@@ -72,7 +72,7 @@ The models were evaluated using:
 
 ## 8. Project File
 
-`Iris_Classification.ipynb` – Contains the complete implementation, visualizations, model evaluation, and observations.
+`iris_Classification.ipynb` – Contains the complete implementation, visualizations, model evaluation, and observations.
 
 ## 9. How to Run
 
